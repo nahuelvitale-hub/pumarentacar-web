@@ -399,7 +399,12 @@ const EXTRAS = [
   { k:'aero', es:'Entrega en el aeropuerto', pt:'Entrega no aeroporto', en:'Airport delivery' }
 ];
 const xsel = new Set();
-const QUOTES = []; // reseñas reales copiadas de Google: { t: 'texto', n: 'Nombre' }
+const QUOTES = [ // reseñas reales copiadas de Google (texto original)
+  { t: 'Excelente servicio! Los autos impecables! Muy atentos! Alquilé una camioneta y fui a todos los cerros sin problema!', n: 'Bianca Z.' },
+  { t: 'Excelente servicio. Nos dieron un vehículo prácticamente 0km en impecables condiciones, se adaptaron a nuestros tiempos y devolvimos el auto en el aeropuerto. 100% recomendable.', n: 'Maximiliano V.' },
+  { t: 'Nahuel and Conra offer a great service and clear, quick communication. Transparent and competitive pricing with no hidden fees. Casual and relaxed service. Highly recommend Puma for a few days to explore the beauty of Bariloche!', n: 'Megan W.' },
+  { t: 'Impecable todo, como siempre! Super atentos. Gracias una vez más.', n: 'Vanesa S.' }
+];
 const FAQS = [
   { q:{es:'¿Qué necesito para alquilar?',pt:'O que preciso para alugar?',en:'What do I need to rent?'}, a:{es:'Tener 19 años o más, licencia de conducir válida y una tarjeta de crédito personal como garantía (no hacemos bloqueo en la tarjeta).',pt:'Ter 19 anos ou mais, carteira de motorista válida e um cartão de crédito pessoal como garantia (não fazemos bloqueio no cartão).',en:'You must be 19 or older, with a valid driver\'s license and a personal credit card as a guarantee (we don\'t place a hold on it).'} },
   { q:{es:'¿Puedo cruzar a Chile con el auto?',pt:'Posso atravessar para o Chile com o carro?',en:'Can I drive to Chile?'}, a:{es:'Por el momento no estamos habilitando autos para cruzar a Chile.',pt:'No momento não liberamos os carros para atravessar para o Chile.',en:'Not at the moment: our cars can\'t be taken into Chile.'} },
