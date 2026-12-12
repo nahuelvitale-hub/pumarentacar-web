@@ -306,23 +306,6 @@ a.wa.ghost{background:transparent;color:var(--wa);border:2px solid var(--wa)}
 </section>
 
 <style>
-#clima{background:var(--card)}
-.wbox{background:#fff;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
-.wbox iframe{display:block;width:100%;height:400px;border:0}
-.wsrc{font-size:13px;color:var(--soft);margin-top:8px}
-.wsrc a{color:inherit}
-@media(max-width:600px){.wbox iframe{height:430px}}
-</style>
-<section id="clima">
-  <div class="wrap">
-    <h2 data-t="w_title">El clima en Bariloche</h2>
-    <p class="lead" data-t="w_lead">Pronóstico para los próximos días. Ideal para planear tus salidas.</p>
-    <div class="wbox" id="wbox"></div>
-    <p class="wsrc"><span data-t="w_src">Pronóstico de</span> <a id="wlink" href="https://www.meteoblue.com/es/tiempo/semana/san-carlos-de-bariloche_argentina_7647007" target="_blank" rel="noopener">meteoblue</a></p>
-  </div>
-</section>
-
-<style>
 #ski{background:linear-gradient(rgba(10,14,13,.72),rgba(10,14,13,.82)),url(img/nieve.jpg) center 70%/cover;color:#fff}
 #ski .lead{color:#d6e6e3}
 .skig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -508,7 +491,7 @@ const L = {
     r1t:'Requisitos',r1:'19 años o más, licencia de conducir válida y tarjeta de crédito personal como garantía. No hacemos bloqueo en la tarjeta.',r2t:'Formas de pago',r2:'Efectivo (el mejor precio), transferencia o débito, y tarjeta de crédito.',r3t:'Importante',r3:'Consultá la disponibilidad por WhatsApp antes de depositar la seña.',
     e_title:'Circuitos para recorrer',e_lead:'Los circuitos que más recomendamos, con las paradas en orden. Tocá “Abrir recorrido” y Google Maps te arma la ruta desde nuestra oficina.',care:'🌲 Cuidemos la Patagonia: llevate tu basura, respetá los senderos y no hagas fuego fuera de los lugares permitidos.',howto:'Cómo llegar',
     k_title:'Temporada de ski',k_lead:'Con auto propio llegás al Cerro Catedral cuando quieras, sin colas ni horarios de traslados.',k1t:'Cerro Catedral',k1:'A unos 20 km del centro. Salí temprano en los días de mucha nieve y llevá cadenas: en temporada pueden ser obligatorias en la subida.',k2t:'Cadenas para nieve',k2:'Pedí cadenas junto con tu reserva y te las entregamos con el auto. Si tenés dudas sobre cómo colocarlas, te explicamos al retirarlo.',k3t:'Clases de ski y snowboard',k3:'Clases privadas con instructores AADIDESS nivel 4 y 5, de medio día o día completo, para principiantes e intermedios. Consultanos y te ponemos en contacto.',
-    w_title:'El clima en Bariloche',w_lead:'Pronóstico para los próximos días. Ideal para planear tus salidas.',w_src:'Pronóstico de',c_title:'Contacto',c1t:'Dónde estamos',c1:'(Restaurante La Esquina)',map:'Ver en el mapa',c_btn:'Escribinos por WhatsApp',pk_t:'Beneficio para nuestros clientes',pk:'15% de descuento pagando en efectivo en el restaurante La Esquina, en Moreno 10.',
+    c_title:'Contacto',c1t:'Dónde estamos',c1:'(Restaurante La Esquina)',map:'Ver en el mapa',c_btn:'Escribinos por WhatsApp',pk_t:'Beneficio para nuestros clientes',pk:'15% de descuento pagando en efectivo en el restaurante La Esquina, en Moreno 10.',
     from:'Desde',perday:'por día en efectivo',doors:'puertas',fr:'Franquicia',day:'día',days:'días',hs:'hs',book:'Reservar por WhatsApp',ask:'Consultar por WhatsApp',na:'Sin disponibilidad online para estas fechas',disc:p=>`Descuento ${p}% por cantidad de días`,
     errOrder:'La devolución tiene que ser posterior al retiro.',errPast:'La fecha de retiro ya pasó.',errLong:'Para más de 60 días, consultanos por WhatsApp.',errDates:'Completá las fechas de retiro y devolución.',loading:'Estamos actualizando los precios. Escribinos por WhatsApp y te cotizamos al instante.',
     hello:'¡Hola! Quería hacer una consulta.',
@@ -528,7 +511,7 @@ const L = {
     r1t:'Requisitos',r1:'19 anos ou mais, carteira de motorista válida e cartão de crédito pessoal como garantia. Não fazemos bloqueio no cartão.',r2t:'Formas de pagamento',r2:'Dinheiro (o melhor preço), transferência ou débito, e cartão de crédito.',r3t:'Importante',r3:'Consulte a disponibilidade pelo WhatsApp antes de depositar o sinal.',
     e_title:'Roteiros para conhecer',e_lead:'Os circuitos que mais recomendamos, com as paradas em ordem. Toque em “Abrir roteiro” e o Google Maps monta a rota a partir do nosso escritório.',care:'🌲 Vamos cuidar da Patagônia: leve seu lixo, respeite as trilhas e não faça fogo fora dos locais permitidos.',howto:'Como chegar',
     k_title:'Temporada de esqui',k_lead:'Com carro próprio você chega ao Cerro Catedral quando quiser, sem filas nem horários de transfer.',k1t:'Cerro Catedral',k1:'A uns 20 km do centro. Saia cedo nos dias de muita neve e leve correntes: na temporada podem ser obrigatórias na subida.',k2t:'Correntes para neve',k2:'Peça correntes junto com a reserva e entregamos com o carro. Se tiver dúvidas sobre como colocá-las, explicamos na retirada.',k3t:'Aulas de esqui e snowboard',k3:'Aulas particulares com instrutores AADIDESS nível 4 e 5, de meio dia ou dia inteiro, para iniciantes e intermediários. Fale conosco e passamos o contato.',
-    w_title:'O clima em Bariloche',w_lead:'Previsão para os próximos dias. Ideal para planejar seus passeios.',w_src:'Previsão de',c_title:'Contato',c1t:'Onde estamos',c1:'(Restaurante La Esquina)',map:'Ver no mapa',c_btn:'Fale conosco pelo WhatsApp',pk_t:'Benefício para nossos clientes',pk:'15% de desconto pagando em dinheiro no restaurante La Esquina, na Moreno 10.',
+    c_title:'Contato',c1t:'Onde estamos',c1:'(Restaurante La Esquina)',map:'Ver no mapa',c_btn:'Fale conosco pelo WhatsApp',pk_t:'Benefício para nossos clientes',pk:'15% de desconto pagando em dinheiro no restaurante La Esquina, na Moreno 10.',
     from:'A partir de',perday:'por dia em dinheiro',doors:'portas',fr:'Franquia',day:'dia',days:'dias',hs:'h',book:'Reservar pelo WhatsApp',ask:'Consultar pelo WhatsApp',na:'Sem disponibilidade online para estas datas',disc:p=>`Desconto de ${p}% pela quantidade de dias`,
     errOrder:'A devolução deve ser depois da retirada.',errPast:'A data de retirada já passou.',errLong:'Para mais de 60 dias, fale conosco pelo WhatsApp.',errDates:'Preencha as datas de retirada e devolução.',loading:'Estamos atualizando os preços. Fale conosco pelo WhatsApp e cotamos na hora.',
     hello:'Olá! Gostaria de fazer uma consulta.',
@@ -548,7 +531,7 @@ const L = {
     r1t:'Requirements',r1:'19 or older, a valid driver\'s license and a personal credit card as a guarantee. We don\'t place a hold on the card.',r2t:'Payment',r2:'Cash (best price), bank transfer or debit, and credit card.',r3t:'Important',r3:'Please check availability on WhatsApp before paying the deposit.',
     e_title:'Drives to explore',e_lead:'Our favourite drives, with the stops in order. Tap “Open route” and Google Maps plans it from our office.',care:'🌲 Let\'s look after Patagonia: take your rubbish with you, stay on the trails and only light fires where allowed.',howto:'Directions',
     k_title:'Ski season',k_lead:'With your own car you reach Cerro Catedral whenever you like, with no queues or shuttle schedules.',k1t:'Cerro Catedral',k1:'About 20 km from downtown. Leave early on heavy-snow days and carry chains: in season they may be required on the way up.',k2t:'Snow chains',k2:'Ask for chains with your booking and we hand them over with the car. We\'ll show you how to fit them at pick-up.',k3t:'Ski and snowboard lessons',k3:'Private lessons with AADIDESS level 4 and 5 instructors, half or full day, for beginners and intermediates. Ask us and we\'ll put you in touch.',
-    w_title:'Bariloche weather',w_lead:'Forecast for the coming days. Handy for planning your trips.',w_src:'Forecast by',c_title:'Contact',c1t:'Where we are',c1:'(La Esquina restaurant)',map:'View on map',c_btn:'Message us on WhatsApp',pk_t:'A perk for our customers',pk:'15% off paying cash at La Esquina restaurant, Moreno 10.',
+    c_title:'Contact',c1t:'Where we are',c1:'(La Esquina restaurant)',map:'View on map',c_btn:'Message us on WhatsApp',pk_t:'A perk for our customers',pk:'15% off paying cash at La Esquina restaurant, Moreno 10.',
     from:'From',perday:'per day in cash',doors:'doors',fr:'Deductible',day:'day',days:'days',hs:'h',book:'Book on WhatsApp',ask:'Ask on WhatsApp',na:'Not available online for these dates',disc:p=>`${p}% multi-day discount`,
     errOrder:'Return must be after pick-up.',errPast:'The pick-up date has already passed.',errLong:'For more than 60 days, please message us on WhatsApp.',errDates:'Please fill in pick-up and return dates.',loading:'We are updating our prices. Message us on WhatsApp for an instant quote.',
     hello:'Hi! I have a question.',
@@ -764,18 +747,11 @@ function applyLang(){
   document.querySelectorAll('[data-h]').forEach(el => { el.innerHTML = t()[el.dataset.h]; });
   document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
   document.querySelectorAll('a.wa-link').forEach(a => a.href = waLink(t().hello));
-  [renderWeather, renderExtras, renderFaq, renderFleet, renderPlaces, renderQuote].forEach(f => { try{ f(); }catch(err){  } }); if(typeof paintBtns === 'function' && $('v-fi')) try{ paintBtns(); if(!$('calbg').hidden) paintCal(); }catch(e){}
+  [renderMapLang, renderExtras, renderFaq, renderFleet, renderPlaces, renderQuote].forEach(f => { try{ f(); }catch(err){  } }); if(typeof paintBtns === 'function' && $('v-fi')) try{ paintBtns(); if(!$('calbg').hidden) paintCal(); }catch(e){}
 }
-function renderWeather(){
-  const box = $('wbox'); if(!box) return;
-  const L = ({ es: ['es','tiempo'], pt: ['pt','tempo'], en: ['en','weather'] })[lang];
-  const days = window.innerWidth < 600 ? 5 : 7;
-  const src = 'https://www.meteoblue.com/' + L[0] + '/' + L[1] + '/widget/daily/san-carlos-de-bariloche_argentina_7647007?geoloc=fixed&days=' + days + '&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&coloured=coloured&pictoicon=1&maxtemperature=1&mintemperature=1&windspeed=1&windgust=0&winddirection=0&uv=0&humidity=0&precipitation=1&precipitationprobability=1&spot=0&pressure=0&layout=bright';
-  const f = box.querySelector('iframe');
-  if(f && f.dataset.src === src) return;
-  box.innerHTML = '<iframe loading="lazy" title="meteoblue" sandbox="allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox" src="' + src + '" data-src="' + src + '"></iframe>';
-  $('wlink').href = 'https://www.meteoblue.com/' + L[0] + '/' + L[1] + '/' + (L[0]==='en'?'week':'semana') + '/san-carlos-de-bariloche_argentina_7647007';
-  const g = $('gmap'); if(g){ const gs = g.src.replace(/hl=\w+/, 'hl=' + L[0]); if(gs !== g.src) g.src = gs; }
+function renderMapLang(){
+  const g = $('gmap'); if(!g) return;
+  const gs = g.src.replace(/hl=\w+/, 'hl=' + lang); if(gs !== g.src) g.src = gs;
 }
 document.querySelectorAll('.ico').forEach(s => s.outerHTML = WA_ICON);
 document.querySelectorAll('.langs button').forEach(bt => bt.addEventListener('click', () => { lang = bt.dataset.l; try{ localStorage.setItem('puma-lang', lang); }catch(e){} applyLang(); }));
